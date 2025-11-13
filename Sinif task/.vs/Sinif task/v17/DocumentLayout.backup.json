@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\07.11.2025\\Sinif task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0E2FC93-4405-4733-B66B-0B8F2C4315E8}|Sinif task\\Sinif task.csproj|c:\\users\\student\\desktop\\07.11.2025\\sinif task\\sinif task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0E2FC93-4405-4733-B66B-0B8F2C4315E8}|Sinif task\\Sinif task.csproj|solutionrelative:sinif task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\07.11.2025\\Sinif task\\Sinif task\\Program.cs",
+              "RelativeDocumentMoniker": "Sinif task\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\07.11.2025\\Sinif task\\Sinif task\\Program.cs",
+              "RelativeToolTip": "Sinif task\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:12:01.585Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
